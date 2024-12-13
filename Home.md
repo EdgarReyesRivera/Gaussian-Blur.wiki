@@ -33,7 +33,9 @@ The blur process:
 - Board: Cyclone V SoC (5CSEMA5F31C6)
 - Memory: On-chip memory blocks
 - Display: VGA output (640x480 @ 60Hz)
-- Input Controls: Push buttons and switches
+- Input Controls: 
+  - KEY[0]: Reset/Display Image
+  - KEY[1]: Start Blur Processing
 
 ### Memory Management
 - Base image stored in .mif format (160x120)
@@ -104,7 +106,6 @@ The blur process:
 
 ### Supporting Files
 - `image.mif`: Contains source image data
-- Quartus Prime project configuration files
 
 ## Detailed Implementation
 
@@ -164,11 +165,20 @@ processed_data <= {
 
 ### Development Progression
 The implementation went through several stages, documented in the attached images:
-1. Initial pattern test showing diagonal lines (Image 1)
-2. Early version with visible banding artifacts (Image 2)
-3. Intermediate stage with color consistency issues (Image 3)
-4. Improved color handling implementation (Image 4)
-5. Final version with correct blur effect (Image 5)
+1. Initial pattern test showing diagonal lines 
+![image](https://github.com/user-attachments/assets/dbb5947f-98c1-4fd0-8989-abeec9dd5436)
+
+2. Early version with visible banding artifacts
+![image](https://github.com/user-attachments/assets/2891692c-da81-4300-ba12-f2157bae7099)
+
+3. Intermediate stage with weird display issues of repeating patterns
+![image](https://github.com/user-attachments/assets/106af90d-904b-4456-9d1d-214901bb00be)
+
+4. Improved by getting rid of the repeating patterns, but converted the image to be mostly green and blue
+![image](https://github.com/user-attachments/assets/bb203cc3-ce73-4d4e-bb01-94e9a6d9d0ee)
+
+5. Final version with correct blur effect
+![image](https://github.com/user-attachments/assets/8accc46d-2c05-4079-8e82-0c34921233c1)
 
 ## Conclusion
 The project successfully implements real-time Gaussian blur processing on FPGA hardware. Key achievements include:
@@ -200,4 +210,3 @@ Potential enhancements include:
 - `debounce.v`: Input debouncing
 - `image.mif`: Source image data
 
-[Link to demo video will be added here]
