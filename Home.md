@@ -165,20 +165,23 @@ processed_data <= {
 
 ### Development Progression
 The implementation went through several stages, documented in the attached images:
-1. Initial pattern test showing diagonal lines 
-![image](https://github.com/user-attachments/assets/dbb5947f-98c1-4fd0-8989-abeec9dd5436)
+1. This is the initial image without any blurring
+![image](https://github.com/user-attachments/assets/6275b0ad-1d2b-4039-aa17-26f357e2ef85)
 
-2. Early version with visible banding artifacts
+2. Initial pattern test showing diagonal lines 
+![20241211_193329](https://github.com/user-attachments/assets/c2032121-b9cd-432d-aecc-e8bb5ae08cb2)
+
+3. Early version with visible banding artifacts
 ![image](https://github.com/user-attachments/assets/2891692c-da81-4300-ba12-f2157bae7099)
 
-3. Intermediate stage with weird display issues of repeating patterns
-![image](https://github.com/user-attachments/assets/106af90d-904b-4456-9d1d-214901bb00be)
+4. Intermediate stage with weird display issues of repeating patterns
+![20241212_195855](https://github.com/user-attachments/assets/e9a378c6-3e75-4a2c-94eb-b3f0542889fb)
 
-4. Improved by getting rid of the repeating patterns, but converted the image to be mostly green and blue
-![image](https://github.com/user-attachments/assets/bb203cc3-ce73-4d4e-bb01-94e9a6d9d0ee)
+5. Improved by getting rid of the repeating patterns, but converted the image to be mostly green and blue
+![20241212_202445](https://github.com/user-attachments/assets/a409f06b-f4a4-49af-b1e5-16599e401dd4)
 
-5. Final version with correct blur effect
-![image](https://github.com/user-attachments/assets/8accc46d-2c05-4079-8e82-0c34921233c1)
+6. Final version with correct blur effect
+![image](https://github.com/user-attachments/assets/2b587761-de5c-4ba1-acc1-cdd3f00c37a7)
 
 ## Conclusion
 The project successfully implements real-time Gaussian blur processing on FPGA hardware. Key achievements include:
@@ -209,4 +212,7 @@ Potential enhancements include:
 - `gaussian_blur_top.v`: System controller
 - `debounce.v`: Input debouncing
 - `image.mif`: Source image data
+
+
+https://github.com/user-attachments/assets/03598cc5-f83d-495e-8dec-2e3497302ec7
 
