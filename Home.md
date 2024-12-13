@@ -41,6 +41,21 @@ The blur process:
 - Double buffering for smooth display updates
 - Memory-efficient processing using fixed-point arithmetic
 
+### Running the Program
+1. **Initial State**
+   - Upon programming, the FPGA will display the original unprocessed image
+
+2. **Processing the Image**
+   - Press KEY[1] to start the Gaussian blur calculation
+   - The system will process the entire image
+   - Processing takes approximately 16ms
+
+3. **Displaying the Image**
+   - Press KEY[0] to display the blurred image
+
+4. **Continual Blurring**
+   - If you would like to continue blurring the image continue by pressing KEY[1] followed by KEY[0] until satisfied
+
 ## File Structure and Purpose
 
 ### Core Components
